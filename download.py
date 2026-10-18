@@ -12,9 +12,9 @@ import requests
 # Change settings here
 # WARNING: These programs would be probably get out of date in the future, and some paths might need correcting if they are updated
 BASE = "site"
-APACHE_URL = "https://www.apachelounge.com/download/VS16/binaries/httpd-2.4.54-win64-VS16.zip"
+APACHE_URL = "https://web.archive.org/web/20220619084224/https://www.apachelounge.com/download/VS16/binaries/httpd-2.4.54-win64-VS16.zip"
 APACHE_ZIP_FOLDERNAME = "Apache24"
-PHP_URL = "https://windows.php.net/downloads/releases/php-7.4.30-Win32-vc15-x64.zip"
+PHP_URL = "https://web.archive.org/web/20220803083133/https://windows.php.net/downloads/releases/php-7.4.30-Win32-vc15-x64.zip"
 MEDIAWIKI_URL = "https://releases.wikimedia.org/mediawiki/1.38/mediawiki-1.38.2.zip"
 MEDIAWIKI_ZIP_FOLDERNAME = "mediawiki-1.38.2"
 
@@ -26,7 +26,7 @@ def download_file(url, dst_filename):
     with requests.get(url, stream=True, headers={"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/103.0.0.0 Safari/537.36"}) as r:
         with open(dst_filename, 'wb') as f:
             shutil.copyfileobj(r.raw, f)
-            
+
 def extract_folder_from_zip(zipfilename, dst_folder, foldername=None):
     with zipfile.ZipFile(zipfilename) as archive:
         if foldername != None:

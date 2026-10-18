@@ -3,7 +3,6 @@
 
 import subprocess
 import sys
-import webbrowser
 import os
 
 # Change settings here
@@ -15,8 +14,6 @@ cmd = BASE + r"\apache\bin\httpd.exe"
 retcode = 0
 
 if os.path.isfile(cmd):
-    webbrowser.open("http://localhost/mediawiki/index.php")
-
     try:
         retcode = subprocess.call([cmd])
     except KeyboardInterrupt:
