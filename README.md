@@ -8,7 +8,7 @@ Simple scripts to download and do the bare minimum to configure MediaWiki, PHP a
 
 ## How to use
 1. First, you need to install Python 3 and some dependencies:  
-`pip install requests tqdm`
+`pip install -r requirements.txt`
 3. Then, run `download.py` to download, extract and configure MediaWiki, Apache and PHP (this may need to be rerun if you move the folder where everything is located, and you can save time by copying the temp folder containing all the zips to avoid redownloading everything).
 4. Finally, `run.py` will start Apache, and your browser should open MediaWiki automatically, so you can start setting up your portable wiki!
 
